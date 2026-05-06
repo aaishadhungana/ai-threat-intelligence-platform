@@ -1,6 +1,6 @@
-# 🚀 Quick Start Guide
+#  Quick Start Guide
 
-Get the Threat Intelligence Platform running in under 5 minutes!
+Get the Threat Intelligence Platform running!
 
 ## Option 1: Docker (Recommended)
 
@@ -8,7 +8,7 @@ Get the Threat Intelligence Platform running in under 5 minutes!
 
 ```bash
 # Clone repository
-git clone https://github.com/Mangesh-Bhattacharya/threat-intelligence-data-analysis.git
+git clone https://github.com/aaishadhungana/ai-threat-intelligence-platform.git
 cd threat-intelligence-data-analysis
 
 # Start all services
@@ -32,7 +32,7 @@ open http://localhost:8501
 
 ```bash
 # Clone repository
-git clone https://github.com/Mangesh-Bhattacharya/threat-intelligence-data-analysis.git
+git clone https://github.com/aaishadhungana/ai-threat-intelligence-platform.git
 cd threat-intelligence-data-analysis
 
 # Create virtual environment
@@ -48,11 +48,6 @@ streamlit run app/dashboard.py
 
 Access at: http://localhost:8501
 
-## Option 3: One-Line Deploy
-
-```bash
-curl -sSL https://raw.githubusercontent.com/Mangesh-Bhattacharya/threat-intelligence-data-analysis/main/scripts/quick-deploy.sh | bash
-```
 
 ## First Steps
 
@@ -72,10 +67,6 @@ curl -sSL https://raw.githubusercontent.com/Mangesh-Bhattacharya/threat-intellig
    pytest tests/ -v
    ```
 
-4. **View Documentation**
-   - [Installation Guide](docs/installation.md)
-   - [Project Summary](PROJECT_SUMMARY.md)
-   - [Security Policy](SECURITY.md)
 
 ## Common Commands
 
@@ -114,19 +105,9 @@ chmod +x scripts/*.sh
 pip install -r requirements.txt --force-reinstall
 ```
 
-## Next Steps
 
-- ⭐ Star the repository
-- 📖 Read the [full documentation](docs/installation.md)
-- 🔐 Review [security best practices](SECURITY.md)
-- 🤝 Check [contributing guidelines](CONTRIBUTING.md)
-
-## Support
-
-- 📧 Email: mangesh.bhattacharya@ontariotechu.net
-- 🐛 Issues: [GitHub Issues](https://github.com/Mangesh-Bhattacharya/threat-intelligence-data-analysis/issues)
-- 💬 Discussions: [GitHub Discussions](https://github.com/Mangesh-Bhattacharya/threat-intelligence-data-analysis/discussions)
+## AAISHA DHUNGANA
 
 ---
 
-**Happy Threat Hunting! 🛡️**
+
